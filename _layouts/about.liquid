@@ -1,7 +1,7 @@
 ---
 layout: default
 ---
-{% assign cv_url = '/assets/pdf/Xuezhou_Xu_CV.pdf' | relative_url %}
+{% assign cv_url = '#' %}
 <!-- Section navigation: each link scrolls to its block below -->
 <nav class="home-nav" aria-label="Sections">
   <div class="home-nav-inner">
@@ -65,7 +65,7 @@ layout: default
 
         <!-- Link row: CV and contact links -->
         <div class="link-row">
-          <span class="link-item"><a href="{{ cv_url }}" target="_blank" rel="noopener">CV</a></span>
+          <span class="link-item"><a href="{{ cv_url }}">CV</a></span>
           {%- if page.social %}
             {% include social_text.liquid %}
           {%- endif -%}
