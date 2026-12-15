@@ -67,6 +67,7 @@ photos:
     if you'd be interested in learning more!
   </p>
   <ol class="proposal-list">
+    <li><a href="{{ '/assets/pdf/Xuezhou_Xu_Research_Proposal.pdf' | relative_url }}">Structured Robot Learning from Imperfect Experience</a> (PhD research proposal, PDF)</li>
     <li>Brain-Body Co-evolving System towards AGI</li>
   </ol>
 </section>
